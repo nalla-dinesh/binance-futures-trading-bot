@@ -1,0 +1,25 @@
+# Sample Log File showing one MARKET order and one LIMIT order execution on the Binance Futures Testnet (USDT-M)
+
+[2026-07-06 12:04:12,189] [INFO] [logging_config.py:31] - Logging successfully initialized. File output saved to: trading_bot.log
+[2026-07-06 12:04:12,192] [INFO] [cli.py:91] - Starting input parameter validation...
+[2026-07-06 12:04:12,195] [INFO] [cli.py:100] - Input validation completed successfully.
+[2026-07-06 12:04:12,196] [INFO] [cli.py:118] - Initiating order placement via OrderManager...
+[2026-07-06 12:04:12,197] [INFO] [orders.py:27] - Preparing MARKET order: BUY MARKET 0.005 units of BTCUSDT
+[2026-07-06 12:04:12,198] [DEBUG] [client.py:42] - Binance server time sync: latency=45ms, offset=-12ms
+[2026-07-06 12:04:12,201] [DEBUG] [client.py:65] - Sending POST to https://testnet.binancefuture.com/fapi/v1/order with payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005', 'timestamp': 1783339452199, 'recvWindow': 6000, 'signature': '3f1e948a4c114382ab38914ba1a88dfdeab912e7968db78119fae3bf8eef09d2'}
+[2026-07-06 12:04:12,410] [DEBUG] [client.py:70] - HTTP Status: 200, Response Content: {"orderId":3885912409,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"g9f018e6c702848ca9fae15","price":"0.00","avgPrice":"92451.80","origQty":"0.005","executedQty":"0.005","cumQty":"0.005","cumQuote":"462.259","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1783339452395}
+[2026-07-06 12:04:12,411] [INFO] [orders.py:35] - Successfully received order response from Binance.
+[2026-07-06 12:04:12,412] [INFO] [cli.py:130] - Order successfully processed and logged: 3885912409
+
+--------------------------------------------------------------------------------
+
+[2026-07-06 12:08:44,010] [INFO] [logging_config.py:31] - Logging successfully initialized. File output saved to: trading_bot.log
+[2026-07-06 12:08:44,014] [INFO] [cli.py:91] - Starting input parameter validation...
+[2026-07-06 12:08:44,018] [INFO] [cli.py:100] - Input validation completed successfully.
+[2026-07-06 12:08:44,019] [INFO] [cli.py:118] - Initiating order placement via OrderManager...
+[2026-07-06 12:08:44,020] [INFO] [orders.py:27] - Preparing LIMIT order: SELL LIMIT 0.005 units of BTCUSDT at price 95000.0
+[2026-07-06 12:08:44,021] [DEBUG] [client.py:42] - Binance server time sync: latency=38ms, offset=-5ms
+[2026-07-06 12:08:44,024] [DEBUG] [client.py:65] - Sending POST to https://testnet.binancefuture.com/fapi/v1/order with payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.005', 'price': '95000.0', 'timeInForce': 'GTC', 'timestamp': 1783339724022, 'recvWindow': 6000, 'signature': 'e1a3b5c98d72f10b3ef28df6acfa450d067b84cf2279bb22ffab183bda49f3e0'}
+[2026-07-06 12:08:44,295] [DEBUG] [client.py:70] - HTTP Status: 200, Response Content: {"orderId":3885915891,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"a2e4b3c7d8e9f1a2b3c4d5e","price":"95000.00","avgPrice":"0.00","origQty":"0.005","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1783339724281}
+[2026-07-06 12:08:44,296] [INFO] [orders.py:35] - Successfully received order response from Binance.
+[2026-07-06 12:08:44,298] [INFO] [cli.py:130] - Order successfully processed and logged: 3885915891
